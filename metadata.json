@@ -1,0 +1,6 @@
+{
+  "name": "LivingLifeHereNow Website Builder",
+  "description": "Edit and publish the LivingLifeHereNow website, showcasing LiveLifeLock, Minimalist Browser, Contacts Manager - Best Copy to SIM, app privacy policies, setup QR codes, FAQs, and tutorial videos — ready to host on Google Sites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
