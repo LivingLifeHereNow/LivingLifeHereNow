@@ -436,7 +436,7 @@ export function SitePreview({
                       <span aria-hidden="true">·</span>
                       <span>Developer: {activePolicy.developerName}</span>
                       <span aria-hidden="true">·</span>
-                      <span>Effective {activePolicy.effectiveDate}</span>
+                      <span>Last updated {activePolicy.effectiveDate}</span>
                     </div>
                     <h3 className="font-display mt-2 text-2xl font-medium md:text-3xl">
                       {activePolicy.appName}

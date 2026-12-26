@@ -192,27 +192,75 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
       permissions: [
         {
           id: 'lll-p1',
-          name: 'Device lock & screen-control permissions (where enabled)',
+          name: 'Device Owner / Device Administration (Required during setup)',
           purpose:
-            'Used strictly to carry out the focus sessions and lock schedules you explicitly turn on.',
+            'Applies the intentional lock and focus boundaries you configure on your device. Does not transmit personal data off-device.',
         },
         {
           id: 'lll-p2',
-          name: 'Notifications (optional)',
+          name: 'Accessibility Service (Required during setup)',
           purpose:
-            'Used to display quiet session reminders or active lock status when you choose to enable them.',
+            'Supports deterministic, rule-based focus and distraction-blocking features you enable. Not used to read passwords, record keystrokes, bypass Android security, or collect personal data.',
+        },
+        {
+          id: 'lll-p3',
+          name: 'Battery optimization exemption (User-optional)',
+          purpose:
+            'Helps prevent Android power management from stopping active focus sessions or scheduled locks. Accesses zero personal data.',
+        },
+        {
+          id: 'lll-p4',
+          name: 'VPN Service / Local VPN filtering (User-optional · where enabled)',
+          purpose:
+            'Used strictly to enforce user-selected distraction or website filtering rules on the device. LivingLifeHereNow does not log, sell, or route personal browsing traffic to its own servers.',
+        },
+        {
+          id: 'lll-p5',
+          name: 'DNS / Private DNS filtering (User-optional · where enabled)',
+          purpose:
+            'Applies user-selected domain blocking or filtering settings. If you choose a third-party DNS provider, DNS lookup queries are handled by that provider under its own privacy policy.',
+        },
+        {
+          id: 'lll-p6',
+          name: 'Notifications (User-optional)',
+          purpose:
+            'Displays quiet session reminders or active lock status only when you choose to enable them.',
+        },
+        {
+          id: 'lll-p7',
+          name: 'Internet access — built-in browser (User-optional)',
+          purpose:
+            'Used solely when you choose to open websites or searches inside the built-in browser.',
+        },
+        {
+          id: 'lll-p8',
+          name: 'Location — built-in browser (User-optional · prompted on first use)',
+          purpose:
+            'Shared only with websites you choose to visit that request location after you approve the Android prompt.',
+        },
+        {
+          id: 'lll-p9',
+          name: 'Microphone — built-in browser (User-optional · prompted on first use)',
+          purpose:
+            'Used only for voice or audio input on websites you choose to visit after you approve the Android prompt.',
+        },
+        {
+          id: 'lll-p10',
+          name: 'Device storage read / write — built-in browser (User-optional · prompted on first use)',
+          purpose:
+            'Used strictly when you choose to upload a file to a website or save a download to your device.',
         },
       ],
       sections: [
         {
           id: 'lll-s1',
           heading: '1. Information We Collect',
-          body: 'LiveLifeLock does not require you to create an account and does not collect your name, email address, contacts, messages, photos, or location. Focus schedules and app preferences are stored locally on your Android device.',
+          body: 'LiveLifeLock does not require a LivingLifeHereNow account and does not collect your name, email address, contacts, messages, or photos on LivingLifeHereNow servers. Focus schedules and app preferences stay locally on your Android device. If you choose to use the built-in browser and sign into a third-party website, those login credentials and session cookies go directly to the website you visit—never to LivingLifeHereNow.',
         },
         {
           id: 'lll-s2',
-          heading: '2. How Your Device Information Is Used',
-          body: 'Any permissions requested by the app are used exclusively on your device to deliver the core locking and digital wellbeing features you configure. We do not sell, rent, or trade personal data to advertisers or data brokers.',
+          heading: '2. How Permissions & System Features Are Used',
+          body: 'Setup permissions (Device Owner and Accessibility Service) and any user-optional features you turn on (such as battery optimization exemption, local VPN filtering, DNS filtering, notifications, or built-in browser prompts) are used exclusively to deliver the core locking, focus, and browsing features you configure. Optional permissions can be declined or revoked anytime in Android settings. We do not sell, rent, or trade personal data to advertisers or data brokers.',
         },
         {
           id: 'lll-s3',
@@ -232,7 +280,7 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
         {
           id: 'lll-s6',
           heading: '6. Changes to This Policy',
-          body: 'We may update this privacy policy when app features evolve or store requirements change. Any updates will be published on this page along with a revised effective date.',
+          body: 'We may update this privacy policy from time to time if our data or privacy practices materially change. Routine app updates, bug fixes, and improvements that do not change how information is handled do not require updating this policy. Any updates will be posted on this page, and continued use of the app indicates acceptance of the updated policy.',
         },
         {
           id: 'lll-s7',
@@ -253,21 +301,39 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
       permissions: [
         {
           id: 'mb-p1',
-          name: 'Internet access',
+          name: 'Internet access (Required for core browsing)',
           purpose:
             'Required solely to load the web pages and search queries you choose to visit.',
+        },
+        {
+          id: 'mb-p2',
+          name: 'Location (User-optional · prompted on first use)',
+          purpose:
+            'Shared only with websites that request location after you approve the Android prompt.',
+        },
+        {
+          id: 'mb-p3',
+          name: 'Microphone (User-optional · prompted on first use)',
+          purpose:
+            'Used only for voice or audio features on websites you choose to visit after you approve the Android prompt.',
+        },
+        {
+          id: 'mb-p4',
+          name: 'Device storage read / write (User-optional · prompted on first use)',
+          purpose:
+            'Used strictly when you choose to upload a file to a website or save a download to your device.',
         },
       ],
       sections: [
         {
           id: 'mb-s1',
           heading: '1. Information We Collect',
-          body: 'Minimalist Browser does not require registration or sign-in. LivingLifeHereNow does not operate remote servers that log, profile, or store the websites you visit, your search queries, or your bookmarks.',
+          body: 'Minimalist Browser does not require a LivingLifeHereNow account. LivingLifeHereNow does not operate remote servers that log, profile, or store the websites you visit, your search queries, or your bookmarks. Optional permissions (location, microphone, and device storage) can be declined or revoked anytime in Android settings without preventing standard browsing.',
         },
         {
           id: 'mb-s2',
-          heading: '2. Browsing & External Websites',
-          body: 'When you navigate to a third-party website using Minimalist Browser, that website may use its own cookies, server logs, or privacy practices outside our control. We encourage reviewing the privacy policies of the websites you visit.',
+          heading: '2. Website Logins & External Websites',
+          body: 'If you choose to sign into a third-party website inside Minimalist Browser, any usernames, passwords, or session cookies go directly to that website and stay between you, your device, and the site you visited—never on LivingLifeHereNow servers. External websites may use their own cookies, server logs, or privacy practices outside our control; we encourage reviewing their privacy policies.',
         },
         {
           id: 'mb-s3',
@@ -286,8 +352,8 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
         },
         {
           id: 'mb-s6',
-          heading: '6. Policy Updates',
-          body: 'If Minimalist Browser introduces new features that affect privacy practices, we will update this page and its effective date prior to or alongside the release.',
+          heading: '6. Changes to This Policy',
+          body: 'We may update this privacy policy from time to time if our data or privacy practices materially change. Routine app updates, bug fixes, and improvements that do not change how information is handled do not require updating this policy. Any updates will be posted on this page, and continued use of the app indicates acceptance of the updated policy.',
         },
         {
           id: 'mb-s7',
@@ -308,13 +374,13 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
       permissions: [
         {
           id: 'cm-p1',
-          name: 'Read & Write Contacts',
+          name: 'Read & Write Contacts (Required for core feature)',
           purpose:
-            'Essential to view your device address book and write the contacts you select onto your SIM card.',
+            'Essential to view your device address book and write the contacts you select onto your SIM card. All processing stays locally on your device.',
         },
         {
           id: 'cm-p2',
-          name: 'Phone / SIM State (where required by Android)',
+          name: 'Phone / SIM State (Required where needed by Android)',
           purpose:
             'Used solely to detect available SIM card slots and capacity so contacts can be copied safely.',
         },
@@ -348,7 +414,7 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
         {
           id: 'cm-s6',
           heading: '6. Changes to This Policy',
-          body: 'We may revise this privacy policy as Android permissions or Google Play guidelines evolve. Updated versions will be posted here with a revised effective date.',
+          body: 'We may update this privacy policy from time to time if our data or privacy practices materially change. Routine app updates, bug fixes, and improvements that do not change how information is handled do not require updating this policy. Any updates will be posted on this page, and continued use of the app indicates acceptance of the updated policy.',
         },
         {
           id: 'cm-s7',

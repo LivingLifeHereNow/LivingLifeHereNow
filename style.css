@@ -944,6 +944,14 @@ button {
   color: var(--ink);
 }
 
+.perm-status {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
 .perm-purpose {
   color: var(--muted);
   line-height: 1.55;

@@ -121,7 +121,7 @@
               <span aria-hidden="true">·</span>
               <span>Developer: LivingLifeHereNow</span>
               <span aria-hidden="true">·</span>
-              <span>Effective December 21, 2026</span>
+              <span>Last updated December 21, 2026</span>
             </div>
             <h2>LiveLifeLock</h2>
             <p class="policy-summary">
@@ -131,20 +131,109 @@
           </div>
 
           <div class="policy-block">
-            <h3>Permissions overview</h3>
+            <h3>Permissions &amp; system capabilities overview</h3>
             <div class="perm-table">
               <div class="perm-row">
-                <div class="perm-name">Device lock &amp; screen-control permissions (where enabled)</div>
+                <div class="perm-name">
+                  Device Owner / Device Administration
+                  <span class="perm-status">Required during setup</span>
+                </div>
                 <div class="perm-purpose">
-                  Used strictly to carry out the focus sessions and lock schedules you explicitly
-                  turn on.
+                  Applies the intentional lock and focus boundaries you configure on your device.
+                  Does not transmit personal data off-device.
                 </div>
               </div>
               <div class="perm-row">
-                <div class="perm-name">Notifications (optional)</div>
+                <div class="perm-name">
+                  Accessibility Service
+                  <span class="perm-status">Required during setup</span>
+                </div>
                 <div class="perm-purpose">
-                  Used to display quiet session reminders or active lock status when you choose to
+                  Supports deterministic, rule-based focus and distraction-blocking features you
+                  enable. Not used to read passwords, record keystrokes, bypass Android security, or
+                  collect personal data.
+                </div>
+              </div>
+              <div class="perm-row">
+                <div class="perm-name">
+                  Battery optimization exemption
+                  <span class="perm-status">User-optional · recommended for reliability</span>
+                </div>
+                <div class="perm-purpose">
+                  Helps prevent Android power management from stopping active focus sessions or
+                  scheduled locks. Accesses zero personal data.
+                </div>
+              </div>
+              <div class="perm-row">
+                <div class="perm-name">
+                  VPN Service / Local VPN filtering
+                  <span class="perm-status">User-optional · only where enabled</span>
+                </div>
+                <div class="perm-purpose">
+                  Used strictly to enforce user-selected distraction or website filtering rules on
+                  the device. LivingLifeHereNow does not log, sell, or route personal browsing
+                  traffic to its own servers.
+                </div>
+              </div>
+              <div class="perm-row">
+                <div class="perm-name">
+                  DNS / Private DNS filtering
+                  <span class="perm-status">User-optional · only where enabled</span>
+                </div>
+                <div class="perm-purpose">
+                  Applies user-selected domain blocking or filtering settings. If you choose a
+                  third-party DNS provider, DNS lookup queries are handled by that provider under
+                  its own privacy policy.
+                </div>
+              </div>
+              <div class="perm-row">
+                <div class="perm-name">
+                  Notifications
+                  <span class="perm-status">User-optional</span>
+                </div>
+                <div class="perm-purpose">
+                  Displays quiet session reminders or active lock status only when you choose to
                   enable them.
+                </div>
+              </div>
+              <div class="perm-row">
+                <div class="perm-name">
+                  Internet access (built-in browser)
+                  <span class="perm-status">User-optional · only when browser is used</span>
+                </div>
+                <div class="perm-purpose">
+                  Used solely when you choose to open websites or searches inside the built-in
+                  browser.
+                </div>
+              </div>
+              <div class="perm-row">
+                <div class="perm-name">
+                  Location (built-in browser)
+                  <span class="perm-status">User-optional · prompted on first use</span>
+                </div>
+                <div class="perm-purpose">
+                  Shared only with websites you choose to visit that request location (such as maps
+                  or local search) after you approve the Android prompt.
+                </div>
+              </div>
+              <div class="perm-row">
+                <div class="perm-name">
+                  Microphone (built-in browser)
+                  <span class="perm-status">User-optional · prompted on first use</span>
+                </div>
+                <div class="perm-purpose">
+                  Used only for voice or audio input on websites you choose to visit after you
+                  approve the Android prompt.
+                </div>
+              </div>
+              <div class="perm-row">
+                <div class="perm-name">
+                  Device storage read / write (built-in browser)
+                  <span class="perm-status">User-optional · prompted on first use</span>
+                </div>
+                <div class="perm-purpose">
+                  Used strictly when you choose to upload a file to a website or save a download to
+                  your device.
                 </div>
               </div>
             </div>
@@ -153,18 +242,24 @@
           <div class="policy-block">
             <h3>1. Information We Collect</h3>
             <p>
-              LiveLifeLock does not require you to create an account and does not collect your name,
-              email address, contacts, messages, photos, or location. Focus schedules and app
-              preferences are stored locally on your Android device.
+              LiveLifeLock does not require a LivingLifeHereNow account and does not collect your
+              name, email address, contacts, messages, or photos on LivingLifeHereNow servers.
+              Focus schedules and app preferences stay locally on your Android device. If you choose
+              to use the built-in browser and sign into a third-party website, those login
+              credentials and session cookies go directly to the website you visit—never to
+              LivingLifeHereNow.
             </p>
           </div>
 
           <div class="policy-block">
-            <h3>2. How Your Device Information Is Used</h3>
+            <h3>2. How Permissions &amp; System Features Are Used</h3>
             <p>
-              Any permissions requested by the app are used exclusively on your device to deliver
-              the core locking and digital wellbeing features you configure. We do not sell, rent,
-              or trade personal data to advertisers or data brokers.
+              Setup permissions (Device Owner and Accessibility Service) and any user-optional
+              features you turn on (such as battery optimization exemption, local VPN filtering, DNS
+              filtering, notifications, or built-in browser prompts) are used exclusively to deliver
+              the core locking, focus, and browsing features you configure. Optional permissions can
+              be declined or revoked anytime in Android settings. We do not sell, rent, or trade
+              personal data to advertisers or data brokers.
             </p>
           </div>
 
@@ -197,9 +292,11 @@
           <div class="policy-block">
             <h3>6. Changes to This Policy</h3>
             <p>
-              We may update this privacy policy when app features evolve or store requirements
-              change. Any updates will be published on this page along with a revised effective
-              date.
+              We may update this privacy policy from time to time if our data or privacy practices
+              materially change. Routine app updates, bug fixes, and improvements that do not
+              change how information is handled do not require updating this policy. Any updates
+              will be posted on this page, and continued use of the app indicates acceptance of the
+              updated policy.
             </p>
           </div>
 
@@ -228,7 +325,7 @@
               <span aria-hidden="true">·</span>
               <span>Developer: LivingLifeHereNow</span>
               <span aria-hidden="true">·</span>
-              <span>Effective December 21, 2026</span>
+              <span>Last updated December 21, 2026</span>
             </div>
             <h2>Minimalist Browser</h2>
             <p class="policy-summary">
@@ -241,9 +338,42 @@
             <h3>Permissions overview</h3>
             <div class="perm-table">
               <div class="perm-row">
-                <div class="perm-name">Internet access</div>
+                <div class="perm-name">
+                  Internet access
+                  <span class="perm-status">Required for core browsing</span>
+                </div>
                 <div class="perm-purpose">
                   Required solely to load the web pages and search queries you choose to visit.
+                </div>
+              </div>
+              <div class="perm-row">
+                <div class="perm-name">
+                  Location
+                  <span class="perm-status">User-optional · prompted on first use</span>
+                </div>
+                <div class="perm-purpose">
+                  Shared only with websites that request location (such as maps or local search)
+                  after you approve the Android prompt.
+                </div>
+              </div>
+              <div class="perm-row">
+                <div class="perm-name">
+                  Microphone
+                  <span class="perm-status">User-optional · prompted on first use</span>
+                </div>
+                <div class="perm-purpose">
+                  Used only for voice or audio features on websites you choose to visit after you
+                  approve the Android prompt.
+                </div>
+              </div>
+              <div class="perm-row">
+                <div class="perm-name">
+                  Device storage read / write
+                  <span class="perm-status">User-optional · prompted on first use</span>
+                </div>
+                <div class="perm-purpose">
+                  Used strictly when you choose to upload a file to a website or save a download to
+                  your device.
                 </div>
               </div>
             </div>
@@ -252,18 +382,22 @@
           <div class="policy-block">
             <h3>1. Information We Collect</h3>
             <p>
-              Minimalist Browser does not require registration or sign-in. LivingLifeHereNow does
-              not operate remote servers that log, profile, or store the websites you visit, your
-              search queries, or your bookmarks.
+              Minimalist Browser does not require a LivingLifeHereNow account. LivingLifeHereNow
+              does not operate remote servers that log, profile, or store the websites you visit,
+              your search queries, or your bookmarks. Optional permissions (location, microphone,
+              and device storage) can be declined or revoked anytime in Android settings without
+              preventing standard browsing.
             </p>
           </div>
 
           <div class="policy-block">
-            <h3>2. Browsing &amp; External Websites</h3>
+            <h3>2. Website Logins &amp; External Websites</h3>
             <p>
-              When you navigate to a third-party website using Minimalist Browser, that website may
-              use its own cookies, server logs, or privacy practices outside our control. We
-              encourage reviewing the privacy policies of the websites you visit.
+              If you choose to sign into a third-party website inside Minimalist Browser, any
+              usernames, passwords, or session cookies go directly to that website and stay between
+              you, your device, and the site you visited—never on LivingLifeHereNow servers.
+              External websites may use their own cookies, server logs, or privacy practices
+              outside our control; we encourage reviewing their privacy policies.
             </p>
           </div>
 
@@ -293,10 +427,13 @@
           </div>
 
           <div class="policy-block">
-            <h3>6. Policy Updates</h3>
+            <h3>6. Changes to This Policy</h3>
             <p>
-              If Minimalist Browser introduces new features that affect privacy practices, we will
-              update this page and its effective date prior to or alongside the release.
+              We may update this privacy policy from time to time if our data or privacy practices
+              materially change. Routine app updates, bug fixes, and improvements that do not
+              change how information is handled do not require updating this policy. Any updates
+              will be posted on this page, and continued use of the app indicates acceptance of the
+              updated policy.
             </p>
           </div>
 
@@ -324,7 +461,7 @@
               <span aria-hidden="true">·</span>
               <span>Developer: LivingLifeHereNow</span>
               <span aria-hidden="true">·</span>
-              <span>Effective December 21, 2026</span>
+              <span>Last updated December 21, 2026</span>
             </div>
             <h2>Contacts Manager – Best Copy to SIM</h2>
             <p class="policy-summary">
@@ -338,14 +475,20 @@
             <h3>Permissions overview</h3>
             <div class="perm-table">
               <div class="perm-row">
-                <div class="perm-name">Read &amp; Write Contacts</div>
+                <div class="perm-name">
+                  Read &amp; Write Contacts
+                  <span class="perm-status">Required for core feature</span>
+                </div>
                 <div class="perm-purpose">
                   Essential to view your device address book and write the contacts you select onto
-                  your SIM card.
+                  your SIM card. All processing stays locally on your device.
                 </div>
               </div>
               <div class="perm-row">
-                <div class="perm-name">Phone / SIM State (where required by Android)</div>
+                <div class="perm-name">
+                  Phone / SIM State
+                  <span class="perm-status">Required where needed by Android</span>
+                </div>
                 <div class="perm-purpose">
                   Used solely to detect available SIM card slots and capacity so contacts can be
                   copied safely.
@@ -401,8 +544,11 @@
           <div class="policy-block">
             <h3>6. Changes to This Policy</h3>
             <p>
-              We may revise this privacy policy as Android permissions or Google Play guidelines
-              evolve. Updated versions will be posted here with a revised effective date.
+              We may update this privacy policy from time to time if our data or privacy practices
+              materially change. Routine app updates, bug fixes, and improvements that do not
+              change how information is handled do not require updating this policy. Any updates
+              will be posted on this page, and continued use of the app indicates acceptance of the
+              updated policy.
             </p>
           </div>
 

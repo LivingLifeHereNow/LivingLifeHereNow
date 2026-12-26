@@ -78,7 +78,7 @@ function renderPolicyArticle(policy: PrivacyPolicyDoc): string {
       <span>·</span>
       <span>Developer: ${esc(policy.developerName)}</span>
       <span>·</span>
-      <span>Effective ${esc(policy.effectiveDate)}</span>
+      <span>Last updated ${esc(policy.effectiveDate)}</span>
     </div>
     <h2 class="policy-title">${esc(policy.appName)}</h2>
     <p class="policy-summary">${esc(policy.summary)}</p>
