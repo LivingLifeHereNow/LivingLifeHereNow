@@ -25,6 +25,14 @@ export default defineConfig(() => {
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
           }
+          const staticEntries = ['privacy.html', 'style.css', 'script.js', '.nojekyll', 'images'];
+          for (const entry of staticEntries) {
+            const srcPath = path.resolve(__dirname, entry);
+            const destPath = path.resolve(distDir, entry);
+            if (fs.existsSync(distDir) && fs.existsSync(srcPath)) {
+              fs.cpSync(srcPath, destPath, {recursive: true, force: true});
+            }
+          }
         },
       },
     ],

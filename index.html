@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>LivingLifeHereNow — Website Builder &amp; Google Sites Publisher</title>
+    <title>LivingLifeHereNow — Digital Wellbeing Apps</title>
     <meta
       name="description"
-      content="Edit and export the LivingLifeHereNow website for Google Sites, featuring LiveLifeLock, Minimalist Browser, Contacts Manager - Best Copy to SIM, privacy policies, setup QR codes, FAQs, and video guides."
+      content="LivingLifeHereNow builds simple, private Android tools — LiveLifeLock, Minimalist Browser, and Contacts Manager - Best Copy to SIM — to help you regain control of your time from phones."
     />
-    <meta property="og:title" content="LivingLifeHereNow — Website Builder &amp; Google Sites Publisher" />
+    <meta property="og:title" content="LivingLifeHereNow — Digital Wellbeing Apps" />
     <meta
       property="og:description"
-      content="Showcase digital wellbeing apps, host Play Store privacy policies, prepare setup QR codes and guides, and export directly to Google Sites."
+      content="Practical Android apps for digital wellbeing, distraction-free browsing, and moving contacts cleanly to a feature phone SIM card."
     />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -21,9 +21,594 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="./style.css" />
   </head>
-  <body class="bg-[#F8F9F7] text-[#17211C] antialiased">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+  <body id="top">
+    <!-- Header (3-zone top bar) -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./index.html" class="brand-wordmark">LivingLifeHereNow</a>
+
+        <nav class="header-nav" aria-label="Primary navigation">
+          <a href="#message" class="nav-link">Message</a>
+          <a href="#apps" class="nav-link">Apps</a>
+          <a href="./privacy.html" class="nav-link">Privacy Policy</a>
+          <a href="#setup" class="nav-link">Setup &amp; FAQ</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="mailto:lifelivingherenow@gmail.com" class="btn-primary btn-sm">Contact</a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            data-menu-toggle
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav class="mobile-nav" data-mobile-nav aria-label="Mobile navigation">
+        <a href="#message" class="nav-link">Message</a>
+        <a href="#apps" class="nav-link">Apps</a>
+        <a href="./privacy.html" class="nav-link">Privacy Policy</a>
+        <a href="#setup" class="nav-link">Setup &amp; FAQ</a>
+        <a href="mailto:lifelivingherenow@gmail.com" class="nav-link">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="container">
+        <!-- Hero -->
+        <section class="hero">
+          <div class="hero-copy">
+            <div class="meta-line">Digital wellbeing · Quiet mobile tools</div>
+            <h1 class="hero-title">Take your attention back from your phone.</h1>
+            <p class="hero-lead">
+              LivingLifeHereNow builds simple, private Android tools that quiet screen distractions,
+              protect focused time, and make moving to a simpler phone effortless.
+            </p>
+            <div class="hero-actions">
+              <a href="#apps" class="btn-primary">Explore the apps</a>
+              <button
+                type="button"
+                class="btn-secondary"
+                data-copy-email="lifelivingherenow@gmail.com"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span data-copy-label>lifelivingherenow@gmail.com</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <img
+              src="./images/hero-present-living.jpg"
+              alt="Open book and ceramic coffee mug beside a sunlit garden window with a smartphone resting face-down off to the side"
+              data-fallback-title="LivingLifeHereNow"
+            />
+          </div>
+        </section>
+
+        <!-- Company Message & Principles -->
+        <section id="message" class="section">
+          <div class="mission-grid">
+            <div class="mission-label">The LivingLifeHereNow message</div>
+            <div>
+              <h2 class="mission-heading">
+                Technology should support your life, never compete for it.
+              </h2>
+              <div class="mission-text">
+                <p>
+                  Modern smartphones are built to pull us out of the room we are actually standing
+                  in. A quick check turns into twenty minutes of scrolling, interrupted
+                  conversations, and quiet exhaustion.
+                </p>
+                <p>
+                  LivingLifeHereNow exists for a calmer alternative. We design practical,
+                  straightforward software for people who want to be present with family, finish
+                  meaningful work, and live their days outside of glowing rectangles — whether by
+                  taming the phone already in their pocket or switching to a classic feature phone.
+                </p>
+              </div>
+              <p class="mission-statement">
+                Built with respect for your time, your attention, and your privacy — with zero noisy
+                feeds or unnecessary accounts.
+              </p>
+            </div>
+          </div>
+
+          <div class="principles-grid">
+            <div class="principle-card">
+              <h3>01. Live in the present</h3>
+              <p>
+                Every app is shaped around one goal: helping you finish what you needed on your
+                phone and return smoothly to real life.
+              </p>
+            </div>
+            <div class="principle-card">
+              <h3>02. Calm by design</h3>
+              <p>
+                No endless feeds, manipulative streaks, or distracting pop-ups. Just plain
+                interfaces that do their job quietly.
+              </p>
+            </div>
+            <div class="principle-card">
+              <h3>03. Local-first respect</h3>
+              <p>
+                Your contacts, focus schedules, and browsing habits belong to you. We design our
+                tools to keep personal data on your device.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Three Apps -->
+        <section id="apps" class="section">
+          <div class="section-head-row">
+            <div>
+              <div class="meta-line">Solutions · 3 apps</div>
+              <h2 class="section-heading">Apps built to give your time back</h2>
+              <p class="section-sub">
+                Three focused Android apps created to reduce distraction and simplify switching to a
+                feature phone.
+              </p>
+            </div>
+          </div>
+
+          <div class="apps-list">
+            <!-- App 1: LiveLifeLock -->
+            <article class="app-card">
+              <div class="app-media">
+                <img
+                  src="./images/app-livelifelock.jpg"
+                  alt="Smartphone resting face-down on stone beside an analog wristwatch and linen notebook"
+                  data-fallback-title="LiveLifeLock"
+                />
+              </div>
+              <div class="app-body">
+                <div class="meta-line">
+                  <span>01. Focus &amp; screen time</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Android</span>
+                </div>
+                <h3 class="app-title">LiveLifeLock</h3>
+                <p class="app-tagline">
+                  Step away from your screen and protect the hours that matter.
+                </p>
+                <p class="app-desc">
+                  LiveLifeLock helps you reclaim uninterrupted time from compulsive phone checking.
+                  Set deliberate lock periods for family dinners, deep work, study sessions, or
+                  evenings off — creating calm friction so you stay grounded in the moment instead
+                  of reaching for your screen.
+                </p>
+                <ul class="app-highlights">
+                  <li>Encourages intentional breaks with firm focus sessions</li>
+                  <li>Supports daily boundaries during sleep, study, and family time</li>
+                  <li>Clean controls with zero distracting feeds or reward loops</li>
+                  <li>Designed to work privately on your device</li>
+                </ul>
+                <div class="app-footer">
+                  <span>For anyone tired of mindless unlocking and interruptions.</span>
+                  <!-- To link Google Play later, replace the line below with:
+                       <a href="https://play.google.com/store/apps/details?id=YOUR_ID" class="btn-primary btn-sm">Google Play</a> -->
+                  <a href="./privacy.html#livelifelock" class="text-action">Privacy policy</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- App 2: Minimalist Browser -->
+            <article class="app-card is-reversed">
+              <div class="app-media">
+                <img
+                  src="./images/app-minimalist-browser.jpg"
+                  alt="Calm wooden and stone workspace with teacup, fountain pen, notebook, and minimalist phone"
+                  data-fallback-title="Minimalist Browser"
+                />
+              </div>
+              <div class="app-body">
+                <div class="meta-line">
+                  <span>02. Distraction-free web</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Android</span>
+                </div>
+                <h3 class="app-title">Minimalist Browser</h3>
+                <p class="app-tagline">Look up what you need, then put your phone back down.</p>
+                <p class="app-desc">
+                  Most mobile browsers invite you to linger with news cards, algorithmic feeds, and
+                  noisy start screens. Minimalist Browser strips the web back to a calm utility —
+                  giving you quick access to essential information without pulling you down rabbit
+                  holes.
+                </p>
+                <ul class="app-highlights">
+                  <li>Uncluttered start experience free of algorithmic news feeds</li>
+                  <li>Lightweight navigation focused on deliberate searches</li>
+                  <li>Turns casual browsing back into quick, purposeful tasks</li>
+                  <li>Built with respect for personal privacy on your phone</li>
+                </ul>
+                <div class="app-footer">
+                  <span>For mindful users who want the web as a tool, not a trap.</span>
+                  <a href="./privacy.html#minimalist-browser" class="text-action">Privacy policy</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- App 3: Contacts Manager -->
+            <article class="app-card">
+              <div class="app-media">
+                <img
+                  src="./images/app-contacts-sim.jpg"
+                  alt="Classic keypad feature phone placed beside a smartphone and a gold SIM card on pale stone"
+                  data-fallback-title="Contacts Manager"
+                />
+              </div>
+              <div class="app-body">
+                <div class="meta-line">
+                  <span>03. Feature phone transition</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Android</span>
+                </div>
+                <h3 class="app-title">Contacts Manager – Best Copy to SIM</h3>
+                <p class="app-tagline">
+                  The simplest way to copy your contacts onto a SIM card.
+                </p>
+                <p class="app-desc">
+                  Switching from a smartphone to a feature phone should feel freeing, not
+                  frustrating. Contacts Manager – Best Copy to SIM is built specifically for people
+                  moving to simpler phones: it cleanly reads your saved contacts and copies them
+                  directly to your SIM card so you can take your essential phonebook anywhere
+                  without wrestling with cloud exports.
+                </p>
+                <ul class="app-highlights">
+                  <li>Built specifically for reliable phone-to-SIM contact copying</li>
+                  <li>Bridges the gap when leaving smartphones for a keypad phone</li>
+                  <li>Simple selection so you copy only the numbers you need</li>
+                  <li>Runs locally on your device with zero cloud contact uploads</li>
+                </ul>
+                <div class="app-footer">
+                  <span>For people switching to feature phones or simple backup handsets.</span>
+                  <a href="./privacy.html#contacts-manager" class="text-action">Privacy policy</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="transition-band">
+            <h3>Moving to a feature phone without losing the people you love.</h3>
+            <p>
+              Many people hesitate to try a simpler keypad phone because their entire life of
+              contacts lives inside a smartphone cloud. Contacts Manager – Best Copy to SIM bridges
+              that gap in minutes, moving phone numbers cleanly onto your physical SIM card so you
+              can step into a quieter daily rhythm with confidence.
+            </p>
+          </div>
+        </section>
+
+        <!-- Privacy Policy Hub Strip -->
+        <section class="section">
+          <div class="section-head-row">
+            <div>
+              <div class="meta-line">Transparency · Play Store ready</div>
+              <h2 class="section-heading">Privacy Policies</h2>
+              <p class="section-sub">
+                Each app has a clear, standalone privacy policy hosted directly on this site with
+                direct link anchors for Google Play Console.
+              </p>
+            </div>
+            <a href="./privacy.html" class="btn-secondary btn-sm">Open all policies</a>
+          </div>
+
+          <div class="policy-links-grid">
+            <a href="./privacy.html#livelifelock" class="policy-link-card">
+              <div>
+                <h3>LiveLifeLock</h3>
+                <p>
+                  Local focus schedules, optional notifications, and zero personal account
+                  collection.
+                </p>
+              </div>
+              <div class="policy-link-footer">
+                <span>Read policy</span>
+                <span class="mono">#livelifelock</span>
+              </div>
+            </a>
+
+            <a href="./privacy.html#minimalist-browser" class="policy-link-card">
+              <div>
+                <h3>Minimalist Browser</h3>
+                <p>
+                  No browsing history logging, no remote tracking profiles, and local-only
+                  bookmarks.
+                </p>
+              </div>
+              <div class="policy-link-footer">
+                <span>Read policy</span>
+                <span class="mono">#minimalist-browser</span>
+              </div>
+            </a>
+
+            <a href="./privacy.html#contacts-manager" class="policy-link-card">
+              <div>
+                <h3>Contacts Manager – Best Copy to SIM</h3>
+                <p>
+                  Local-only contact reading and SIM copying. Your address book is never uploaded.
+                </p>
+              </div>
+              <div class="policy-link-footer">
+                <span>Read policy</span>
+                <span class="mono">#contacts-manager</span>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- Setup QR Codes, Walkthrough Videos & FAQ -->
+        <section id="setup" class="section section-last">
+          <div class="section-head-row">
+            <div>
+              <div class="meta-line">Setup &amp; support · Ready for future guides</div>
+              <h2 class="section-heading">Setup QR codes, walkthroughs &amp; FAQ</h2>
+              <p class="section-sub">
+                A home for quick-install QR codes, short setup videos, and clear answers as each
+                guide goes live.
+              </p>
+            </div>
+          </div>
+
+          <!-- QR Codes -->
+          <div class="sub-block">
+            <div class="sub-block-head">
+              <div>
+                <h3>Setup QR codes</h3>
+                <p>Swap these placeholder SVGs with your final Google Play QR codes anytime.</p>
+              </div>
+            </div>
+            <div class="three-col-grid">
+              <div class="qr-card">
+                <div class="qr-frame is-soon">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges" aria-hidden="true"><path fill="#FFFFFF" d="M0 0h33v33H0z"/><path stroke="#17211C" d="M2 2.5h7m1 0h2m1 0h1m1 0h3m2 0h1m3 0h7M2 3.5h1m5 0h1m2 0h1m5 0h1m1 0h2m1 0h1m1 0h1m5 0h1M2 4.5h1m1 0h3m1 0h1m1 0h3m2 0h1m3 0h3m2 0h1m1 0h3m1 0h1M2 5.5h1m1 0h3m1 0h1m3 0h1m4 0h4m3 0h1m1 0h3m1 0h1M2 6.5h1m1 0h3m1 0h1m2 0h1m1 0h2m2 0h2m1 0h1m3 0h1m1 0h3m1 0h1M2 7.5h1m5 0h1m1 0h1m4 0h2m1 0h3m3 0h1m5 0h1M2 8.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M12 9.5h1m1 0h2m4 0h2M2 10.5h1m1 0h1m3 0h2m1 0h3m1 0h1m1 0h2m2 0h1m3 0h1m2 0h1m1 0h1M7 11.5h1m2 0h1m2 0h2m3 0h1m1 0h3m1 0h2m3 0h2M2 12.5h1m1 0h13m1 0h1m2 0h1m4 0h3m1 0h1M3 13.5h3m1 0h1m1 0h2m3 0h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h2M3 14.5h1m4 0h3m1 0h5m3 0h3m1 0h2m4 0h1M4 15.5h4m2 0h1m2 0h1m1 0h2m2 0h1m1 0h2m1 0h2m3 0h2M3 16.5h2m3 0h1m2 0h1m2 0h1m2 0h1m3 0h2m1 0h2m4 0h1M3 17.5h3m1 0h1m1 0h2m2 0h3m7 0h3M3 18.5h1m1 0h1m2 0h3m2 0h3m1 0h2m3 0h1m1 0h1m5 0h1M3 19.5h1m1 0h1m4 0h2m1 0h2m3 0h1m2 0h2m1 0h2m2 0h3M2 20.5h2m1 0h1m2 0h1m2 0h3m1 0h2m1 0h1m1 0h2m4 0h2m2 0h1M4 21.5h1m2 0h1m4 0h1m3 0h3m1 0h1m1 0h1m3 0h1M2 22.5h8m3 0h4m4 0h7m1 0h1M10 23.5h3m1 0h3m2 0h1m2 0h1m3 0h3m1 0h1M2 24.5h7m1 0h1m3 0h1m2 0h1m4 0h1m1 0h1m1 0h1m3 0h1M2 25.5h1m5 0h1m5 0h2m4 0h3m3 0h1m2 0h1M2 26.5h1m1 0h3m1 0h1m2 0h5m1 0h2m2 0h7M2 27.5h1m1 0h3m1 0h1m4 0h1m4 0h2m2 0h2m2 0h4M2 28.5h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h2m1 0h2m2 0h2m2 0h1m2 0h2M2 29.5h1m5 0h1m3 0h2m1 0h4m1 0h1m1 0h1m1 0h1m2 0h1M2 30.5h7m1 0h1m3 0h2m2 0h3m1 0h1m1 0h1m2 0h1m2 0h1"/></svg>
+                  <div class="qr-soon-label">Coming soon</div>
+                </div>
+                <div class="card-title">LiveLifeLock Setup</div>
+                <div class="card-desc">Quick install &amp; focus session setup link</div>
+              </div>
+
+              <div class="qr-card">
+                <div class="qr-frame is-soon">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges" aria-hidden="true"><path fill="#FFFFFF" d="M0 0h33v33H0z"/><path stroke="#17211C" d="M2 2.5h7m1 0h2m1 0h1m1 0h3m2 0h1m3 0h7M2 3.5h1m5 0h1m2 0h1m5 0h1m1 0h2m1 0h1m1 0h1m5 0h1M2 4.5h1m1 0h3m1 0h1m1 0h3m2 0h1m3 0h3m2 0h1m1 0h3m1 0h1M2 5.5h1m1 0h3m1 0h1m3 0h1m4 0h4m3 0h1m1 0h3m1 0h1M2 6.5h1m1 0h3m1 0h1m2 0h1m1 0h2m2 0h2m1 0h1m3 0h1m1 0h3m1 0h1M2 7.5h1m5 0h1m1 0h1m4 0h2m1 0h3m3 0h1m5 0h1M2 8.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M12 9.5h1m1 0h2m4 0h2M2 10.5h1m1 0h1m3 0h2m1 0h3m1 0h1m1 0h2m2 0h1m3 0h1m2 0h1m1 0h1M7 11.5h1m2 0h1m2 0h2m3 0h1m1 0h3m1 0h2m3 0h2M2 12.5h1m1 0h13m1 0h1m2 0h1m4 0h3m1 0h1M3 13.5h3m1 0h1m1 0h2m3 0h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h2M3 14.5h1m4 0h3m1 0h5m3 0h3m1 0h2m4 0h1M4 15.5h4m2 0h1m2 0h1m1 0h2m2 0h1m1 0h2m1 0h2m3 0h2M3 16.5h2m3 0h1m2 0h1m2 0h1m2 0h1m3 0h2m1 0h2m4 0h1M3 17.5h3m1 0h1m1 0h2m2 0h3m7 0h3M3 18.5h1m1 0h1m2 0h3m2 0h3m1 0h2m3 0h1m1 0h1m5 0h1M3 19.5h1m1 0h1m4 0h2m1 0h2m3 0h1m2 0h2m1 0h2m2 0h3M2 20.5h2m1 0h1m2 0h1m2 0h3m1 0h2m1 0h1m1 0h2m4 0h2m2 0h1M4 21.5h1m2 0h1m4 0h1m3 0h3m1 0h1m1 0h1m3 0h1M2 22.5h8m3 0h4m4 0h7m1 0h1M10 23.5h3m1 0h3m2 0h1m2 0h1m3 0h3m1 0h1M2 24.5h7m1 0h1m3 0h1m2 0h1m4 0h1m1 0h1m1 0h1m3 0h1M2 25.5h1m5 0h1m5 0h2m4 0h3m3 0h1m2 0h1M2 26.5h1m1 0h3m1 0h1m2 0h5m1 0h2m2 0h7M2 27.5h1m1 0h3m1 0h1m4 0h1m4 0h2m2 0h2m2 0h4M2 28.5h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h2m1 0h2m2 0h2m2 0h1m2 0h2M2 29.5h1m5 0h1m3 0h2m1 0h4m1 0h1m1 0h1m1 0h1m2 0h1M2 30.5h7m1 0h1m3 0h2m2 0h3m1 0h1m1 0h1m2 0h1m2 0h1"/></svg>
+                  <div class="qr-soon-label">Coming soon</div>
+                </div>
+                <div class="card-title">Minimalist Browser Setup</div>
+                <div class="card-desc">Quick install &amp; calm browsing tips</div>
+              </div>
+
+              <div class="qr-card">
+                <div class="qr-frame is-soon">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges" aria-hidden="true"><path fill="#FFFFFF" d="M0 0h33v33H0z"/><path stroke="#17211C" d="M2 2.5h7m1 0h2m1 0h1m1 0h3m2 0h1m3 0h7M2 3.5h1m5 0h1m2 0h1m5 0h1m1 0h2m1 0h1m1 0h1m5 0h1M2 4.5h1m1 0h3m1 0h1m1 0h3m2 0h1m3 0h3m2 0h1m1 0h3m1 0h1M2 5.5h1m1 0h3m1 0h1m3 0h1m4 0h4m3 0h1m1 0h3m1 0h1M2 6.5h1m1 0h3m1 0h1m2 0h1m1 0h2m2 0h2m1 0h1m3 0h1m1 0h3m1 0h1M2 7.5h1m5 0h1m1 0h1m4 0h2m1 0h3m3 0h1m5 0h1M2 8.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M12 9.5h1m1 0h2m4 0h2M2 10.5h1m1 0h1m3 0h2m1 0h3m1 0h1m1 0h2m2 0h1m3 0h1m2 0h1m1 0h1M7 11.5h1m2 0h1m2 0h2m3 0h1m1 0h3m1 0h2m3 0h2M2 12.5h1m1 0h13m1 0h1m2 0h1m4 0h3m1 0h1M3 13.5h3m1 0h1m1 0h2m3 0h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h2M3 14.5h1m4 0h3m1 0h5m3 0h3m1 0h2m4 0h1M4 15.5h4m2 0h1m2 0h1m1 0h2m2 0h1m1 0h2m1 0h2m3 0h2M3 16.5h2m3 0h1m2 0h1m2 0h1m2 0h1m3 0h2m1 0h2m4 0h1M3 17.5h3m1 0h1m1 0h2m2 0h3m7 0h3M3 18.5h1m1 0h1m2 0h3m2 0h3m1 0h2m3 0h1m1 0h1m5 0h1M3 19.5h1m1 0h1m4 0h2m1 0h2m3 0h1m2 0h2m1 0h2m2 0h3M2 20.5h2m1 0h1m2 0h1m2 0h3m1 0h2m1 0h1m1 0h2m4 0h2m2 0h1M4 21.5h1m2 0h1m4 0h1m3 0h3m1 0h1m1 0h1m3 0h1M2 22.5h8m3 0h4m4 0h7m1 0h1M10 23.5h3m1 0h3m2 0h1m2 0h1m3 0h3m1 0h1M2 24.5h7m1 0h1m3 0h1m2 0h1m4 0h1m1 0h1m1 0h1m3 0h1M2 25.5h1m5 0h1m5 0h2m4 0h3m3 0h1m2 0h1M2 26.5h1m1 0h3m1 0h1m2 0h5m1 0h2m2 0h7M2 27.5h1m1 0h3m1 0h1m4 0h1m4 0h2m2 0h2m2 0h4M2 28.5h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h2m1 0h2m2 0h2m2 0h1m2 0h2M2 29.5h1m5 0h1m3 0h2m1 0h4m1 0h1m1 0h1m1 0h1m2 0h1M2 30.5h7m1 0h1m3 0h2m2 0h3m1 0h1m1 0h1m2 0h1m2 0h1"/></svg>
+                  <div class="qr-soon-label">Coming soon</div>
+                </div>
+                <div class="card-title">Contacts Manager – Best Copy to SIM</div>
+                <div class="card-desc">Feature phone contact guide &amp; install</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Videos -->
+          <div class="sub-block">
+            <div class="sub-block-head">
+              <div>
+                <h3>Setup &amp; usage videos</h3>
+                <p>Short walkthroughs explaining how to copy contacts to SIM and build calmer phone habits.</p>
+              </div>
+            </div>
+            <div class="three-col-grid">
+              <div class="video-card">
+                <div class="video-frame">
+                  <!-- To embed a YouTube video later, replace this div with:
+                       <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Walkthrough" loading="lazy" allowfullscreen></iframe> -->
+                  <div class="video-placeholder">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="12" cy="12" r="9"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                    <span>Walkthrough video coming soon</span>
+                  </div>
+                </div>
+                <div class="meta-line">Walkthrough · Coming soon</div>
+                <div class="card-title">Copy smartphone contacts to your SIM card for a feature phone</div>
+                <p class="card-desc">
+                  Step-by-step guide to choosing contacts, checking SIM capacity, and moving cleanly to a keypad phone.
+                </p>
+              </div>
+
+              <div class="video-card">
+                <div class="video-frame">
+                  <div class="video-placeholder">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="12" cy="12" r="9"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                    <span>Walkthrough video coming soon</span>
+                  </div>
+                </div>
+                <div class="meta-line">Walkthrough · Coming soon</div>
+                <div class="card-title">Getting started with LiveLifeLock focus sessions</div>
+                <p class="card-desc">
+                  How to set up your first phone-free block and build a calm daily routine without constant interruptions.
+                </p>
+              </div>
+
+              <div class="video-card">
+                <div class="video-frame">
+                  <div class="video-placeholder">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="12" cy="12" r="9"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                    <span>Walkthrough video coming soon</span>
+                  </div>
+                </div>
+                <div class="meta-line">Walkthrough · Coming soon</div>
+                <div class="card-title">Setting up Minimalist Browser for quiet browsing</div>
+                <p class="card-desc">
+                  Tips for keeping web lookups quick, focused, and free from endless scrolling.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ -->
+          <div class="sub-block">
+            <div class="sub-block-head">
+              <div>
+                <h3>Frequently asked questions</h3>
+                <p>Helpful answers about digital wellbeing, copying contacts to SIM, and feature phones.</p>
+              </div>
+              <div class="segmented-tabs" role="group" aria-label="Filter questions by topic">
+                <button type="button" class="seg-btn is-active" data-faq-filter="All" aria-pressed="true">All</button>
+                <button type="button" class="seg-btn" data-faq-filter="Contacts Manager" aria-pressed="false">Contacts Manager</button>
+                <button type="button" class="seg-btn" data-faq-filter="Privacy" aria-pressed="false">Privacy</button>
+                <button type="button" class="seg-btn" data-faq-filter="LiveLifeLock" aria-pressed="false">LiveLifeLock</button>
+                <button type="button" class="seg-btn" data-faq-filter="Minimalist Browser" aria-pressed="false">Minimalist Browser</button>
+                <button type="button" class="seg-btn" data-faq-filter="Support" aria-pressed="false">Support</button>
+              </div>
+            </div>
+
+            <div class="faq-list">
+              <div class="faq-item is-open" data-faq-category="Contacts Manager">
+                <button type="button" class="faq-trigger" aria-expanded="true">
+                  <span>Why copy contacts to a SIM card when moving to a feature phone?</span>
+                  <span class="faq-trigger-meta">
+                    <span class="faq-category-text">Contacts Manager</span>
+                    <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </span>
+                </button>
+                <div class="faq-answer">
+                  Feature phones and simple keypad phones rarely connect to modern smartphone cloud
+                  accounts. Storing your essential names and phone numbers directly on the SIM card
+                  lets you insert that SIM into a simpler phone and keep everyone you care about
+                  ready to call right away.
+                </div>
+              </div>
+
+              <div class="faq-item" data-faq-category="Contacts Manager">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>How many contacts can a standard SIM card hold?</span>
+                  <span class="faq-trigger-meta">
+                    <span class="faq-category-text">Contacts Manager</span>
+                    <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </span>
+                </button>
+                <div class="faq-answer">
+                  Most physical SIM cards store between 250 and 500 entries, and older cards shorten
+                  very long contact names. Before switching, choose the people you actually reach
+                  out to regularly — it is also a freeing way to simplify your phonebook.
+                </div>
+              </div>
+
+              <div class="faq-item" data-faq-category="Privacy">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Are my contacts uploaded anywhere when I use Contacts Manager?</span>
+                  <span class="faq-trigger-meta">
+                    <span class="faq-category-text">Privacy</span>
+                    <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </span>
+                </button>
+                <div class="faq-answer">
+                  No. Copying contacts to your SIM card happens directly on your Android device.
+                  LivingLifeHereNow does not upload or store your address book on external servers.
+                </div>
+              </div>
+
+              <div class="faq-item" data-faq-category="LiveLifeLock">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Who is LiveLifeLock designed for?</span>
+                  <span class="faq-trigger-meta">
+                    <span class="faq-category-text">LiveLifeLock</span>
+                    <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </span>
+                </button>
+                <div class="faq-answer">
+                  LiveLifeLock is for anyone who wants firmer boundaries with their smartphone —
+                  students studying for exams, parents protecting family dinners, or individuals
+                  cutting down on evening scrolling without giving up a smartphone completely.
+                </div>
+              </div>
+
+              <div class="faq-item" data-faq-category="Minimalist Browser">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>How is Minimalist Browser different from a standard browser?</span>
+                  <span class="faq-trigger-meta">
+                    <span class="faq-category-text">Minimalist Browser</span>
+                    <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </span>
+                </button>
+                <div class="faq-answer">
+                  It removes the distracting algorithmic feeds, news recommendations, and noisy
+                  dashboards that turn a quick lookup into a long scroll session, keeping the web
+                  straightforward and quiet.
+                </div>
+              </div>
+
+              <div class="faq-item" data-faq-category="Support">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>How can I contact LivingLifeHereNow for help or feedback?</span>
+                  <span class="faq-trigger-meta">
+                    <span class="faq-category-text">Support</span>
+                    <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </span>
+                </button>
+                <div class="faq-answer">
+                  Write directly to
+                  <a href="mailto:lifelivingherenow@gmail.com">lifelivingherenow@gmail.com</a>. We
+                  read feedback carefully and continue improving setup guides, FAQs, and video
+                  walkthroughs based on real questions.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>LivingLifeHereNow · Practical tools for living in the present moment.</div>
+        <div class="footer-links">
+          <a href="./privacy.html">Privacy Policies</a>
+          <button
+            type="button"
+            class="text-action"
+            data-copy-email="lifelivingherenow@gmail.com"
+          >
+            <span data-copy-label>lifelivingherenow@gmail.com</span>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
   </body>
 </html>
