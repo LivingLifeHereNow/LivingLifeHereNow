@@ -154,4 +154,60 @@
       }
     });
   });
+
+  // 7. Click-to-play YouTube embed (privacy-enhanced youtube-nocookie.com)
+  function extractYoutubeId(rawValue) {
+    var val = (rawValue || "").trim();
+    if (!val) return "";
+    if (/^[a-zA-Z0-9_-]{6,20}$/.test(val)) return val;
+    try {
+      var parsed = new URL(val);
+      var host = parsed.hostname.replace(/^www\./, "").toLowerCase();
+      if (host === "youtu.be") {
+        var shortId = parsed.pathname.replace(/^\//, "").split("/")[0];
+        return /^[a-zA-Z0-9_-]{6,20}$/.test(shortId) ? shortId : "";
+      }
+      if (host === "youtube.com" || host === "m.youtube.com" || host === "youtube-nocookie.com") {
+        var v = parsed.searchParams.get("v");
+        if (v && /^[a-zA-Z0-9_-]{6,20}$/.test(v)) return v;
+        var match = parsed.pathname.match(/^\/(?:embed|shorts|live)\/([a-zA-Z0-9_-]{6,20})/);
+        if (match) return match[1];
+      }
+    } catch (e) {
+      return "";
+    }
+    return "";
+  }
+
+  document.querySelectorAll(".video-embed-slot").forEach(function (slot) {
+    var playBtn = slot.querySelector("[data-video-play]");
+    var statusNote = slot.querySelector("[data-video-status]");
+    if (!playBtn) return;
+
+    playBtn.addEventListener("click", function () {
+      var rawId = slot.getAttribute("data-youtube-id") || "";
+      var videoId = extractYoutubeId(rawId);
+
+      if (!videoId) {
+        if (statusNote) {
+          statusNote.hidden = !statusNote.hidden;
+        }
+        return;
+      }
+
+      var title = slot.getAttribute("data-video-title") || "Setup walkthrough video";
+      var iframe = document.createElement("iframe");
+      iframe.src =
+        "https://www.youtube-nocookie.com/embed/" +
+        encodeURIComponent(videoId) +
+        "?autoplay=1&rel=0";
+      iframe.title = title;
+      iframe.allow =
+        "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+      iframe.allowFullscreen = true;
+
+      slot.innerHTML = "";
+      slot.appendChild(iframe);
+    });
+  });
 })();

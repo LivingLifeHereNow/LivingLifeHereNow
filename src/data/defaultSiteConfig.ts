@@ -122,8 +122,9 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
       status: 'Available on account',
       tagline: 'Step away from your screen and protect the hours that matter.',
       description:
-        'LiveLifeLock helps you reclaim uninterrupted time from compulsive phone checking. Set deliberate lock periods for family dinners, deep work, study sessions, or evenings off — creating calm physical friction so you stay grounded in the moment instead of reaching for your screen.',
-      audience: 'For anyone tired of mindless unlocking and constant digital interruptions.',
+        'LiveLifeLock helps you reclaim uninterrupted time from compulsive phone checking. Set deliberate lock periods for family dinners, deep work, study sessions, or evenings off — creating calm physical friction so you stay grounded in the moment instead of reaching for your screen. This app supports your determination rather than replacing your willpower: decide your rules clearly beforehand, and let it back up your resolve when temptation strikes.',
+      audience:
+        'For people who have tried other screen-time and blocker apps that did not hold up—and want firm rules that stand when the urge hits to break them.',
       highlights: [
         'Encourages intentional breaks with firm, reliable focus sessions',
         'Supports healthier daily boundaries during sleep, study, and family time',
@@ -167,7 +168,8 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
       tagline: 'The simplest way to copy your contacts onto a SIM card.',
       description:
         'Switching from a smartphone to a feature phone should feel freeing, not frustrating. Contacts Manager – Best Copy to SIM is built specifically for people moving to simpler phones: it cleanly reads your saved contacts and copies them directly to your SIM card so you can take your essential phonebook anywhere without wrestling with cloud exports.',
-      audience: 'For people transitioning to feature phones ("dumbphones"), backup phones, or simple daily handsets.',
+      audience:
+        'For people who have tried other apps to limit phone use and none worked for them—and who are ready to move to a feature phone so they stay firm against the urge to fall back into smartphone habits.',
       highlights: [
         'Built specifically for reliable phone-to-SIM contact copying',
         'Helps bridge the gap when leaving smartphone ecosystems for a keypad phone',
@@ -496,22 +498,22 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
   ],
   videos: [
     {
+      id: 'vid-2',
+      appId: 'livelifelock',
+      title: 'LiveLifeLock initial setup & permissions guide',
+      description:
+        'Complete 3:45 walkthrough covering Device Owner setup, Accessibility, focus locks, and getting started smoothly.',
+      duration: 'LiveLifeLock · 3:45 walkthrough',
+      videoUrl: 'https://youtu.be/R17yqLvZ99o',
+      comingSoon: false,
+    },
+    {
       id: 'vid-1',
       appId: 'contacts-manager',
       title: 'Copy smartphone contacts to your SIM card for a feature phone',
       description:
         'A short step-by-step walkthrough showing how to select your contacts, verify SIM capacity, and move smoothly into a keypad phone.',
-      duration: 'Walkthrough · Coming soon',
-      videoUrl: '',
-      comingSoon: true,
-    },
-    {
-      id: 'vid-2',
-      appId: 'livelifelock',
-      title: 'Getting started with LiveLifeLock focus sessions',
-      description:
-        'How to set up your first phone-free block and build a calm daily routine without constant interruptions.',
-      duration: 'Walkthrough · Coming soon',
+      duration: 'Contacts Manager · Coming soon',
       videoUrl: '',
       comingSoon: true,
     },
@@ -521,7 +523,7 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
       title: 'Setting up Minimalist Browser for quiet browsing',
       description:
         'Tips for keeping web lookups quick, focused, and free from endless scrolling.',
-      duration: 'Walkthrough · Coming soon',
+      duration: 'Minimalist Browser · Coming soon',
       videoUrl: '',
       comingSoon: true,
     },
